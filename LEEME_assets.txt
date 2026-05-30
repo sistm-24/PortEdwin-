@@ -1,0 +1,10 @@
+Coloca aquí tus archivos personales:
+
+- foto-perfil.jpg
+- fondo-portafolio.jpg
+- fondo-industrial.jpg
+- CV_Edwin_Guevara.pdf
+- certificado_powerbi.pdf
+- certificado_sql.pdf
+
+Si cambias el nombre de un archivo, actualiza la ruta en index.html o css/styles.css.
